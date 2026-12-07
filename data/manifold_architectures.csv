@@ -1,0 +1,9 @@
+case,header_shape,port_layout,port_layout_meaning,max_chip_temp_C,pressure_drop_Pa,verdict
+a,isosceles,TCIO,top-centre inlet and outlet (vertical pipes on the header centrelines),64.27,45.45,selected
+b,trapezoidal,SISO,single side inlet and single side outlet (pipe axis along the header),76.57,39.50,rejected: jet momentum starves fins near the inlet; diagonal hot spot
+c,rectangular,SISO,single side inlet and single side outlet (pipe axis along the header),74.64,46.60,rejected: same momentum skew plus a recirculation zone
+d,isosceles,FIFO,face inlet and face outlet (pipes aimed straight down the fin channels),73.96,36.84,rejected: central jet over-feeds the middle channels and starves the sides
+e,trapezoidal,TRILO,top-right inlet and left outlet (diagonal corner pipes),66.66,49.79,rejected: flow hugs the diagonal; fins over the chip under-fed; swirl in header
+f,rectangular,TRILO,top-right inlet and left outlet (diagonal corner pipes),69.43,50.00,rejected: as (e) with a stronger recirculation zone
+g,rectangular,TCIO,top-centre inlet and outlet,63.43,49.80,runner-up: 0.84 K cooler than (a) but 4.35 Pa more pressure drop from header recirculation
+h,rectangular + guide vanes,SISO,single side inlet with curved horizontal guide vanes,69.00,18.54,rejected: most uniform flow and lowest pressure drop but 4.7 K hotter than (a) and hard to manufacture

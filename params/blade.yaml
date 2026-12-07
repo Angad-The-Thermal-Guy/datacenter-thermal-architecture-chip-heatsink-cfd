@@ -1,0 +1,18 @@
+# Blade-level plumbing (report 4.1.6, Table 7, Appendix MATLAB code). Units: mm unless stated.
+gpus_per_blade: 8
+configuration: 4P x 2S          # 4 parallel branches, 2 cold plates in series per branch
+blade_flow_LPM: 9.0             # [4.1.10]
+blade_inlet_temp_C: 29.4        # warm-water set point from the cooling-tower loop [4.1.6]
+header_d: 40.0                  # velocity-matched header, 4 x 20 mm branch area [4.1.6.2]
+header_len: 700.0               # [Table 7, section 2]
+branch_d: 20.0                  # [4.1.6.2]
+branch_feed_len: 50.0           # [Table 7, section 3]
+series_link_len: 100.0          # tube between the two cold plates of a branch [Table 7, section 4]
+qd_family: SCG12 / G3/4 (25.279 mm ID above 6.84 LPM)   # [Appendix code]
+pump_efficiency: 0.70
+motor_efficiency: 0.92
+# Render-only layout (ASSUMED, not in the report): board size and GPU pitch.
+board_w: 820.0
+board_l: 420.0
+board_t: 1.6
+package_w: 55.0

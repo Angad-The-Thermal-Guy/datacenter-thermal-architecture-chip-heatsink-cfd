@@ -1,0 +1,3 @@
+width_mm,length_mm,fin_height_mm,max_chip_temp_C,source
+75,100,22,55.06,legend maximum of report Fig 11(b)
+50,100,22,55.21,legend maximum of report Fig 11(a)

@@ -1,0 +1,108 @@
+# Single source of truth for the cold-plate geometry.
+# Units: mm unless stated. Every number here comes from the MIE1242 report
+# (section in brackets) or is marked ASSUMED with the reason.
+
+chip:
+  die_w: 25.0            # silicon die footprint [Table 1]
+  die_l: 25.0
+  die_t: 0.5             # [Table 1]
+  power_W: 350.0         # per GPU at peak load [2.1]
+
+tim:
+  product: PG150A-00-30GY
+  t: 0.3                 # compressed bond line [4.1.9.1, Table 8]
+  k_W_mK: 15.0
+
+# Geometry V1 = the released design (stage S6 below).
+final:
+  base_w: 50.0           # heat-sink width, across the fins [4.1.2]
+  base_l: 50.0           # heat-sink length, along the flow [4.1.3]
+  base_t: 3.0            # ASSUMED: Table 1 gives a 50x50x25 envelope with 22 mm fins -> 3 mm base
+  fin_h: 22.0            # [4.1.1]
+  fin_t: 1.0             # [4.1.4]
+  fin_gap: 3.0           # [4.1.4] (pitch 4 mm)
+  header_len: 20.0       # fluid-domain length upstream and downstream of the fins [4.1.8]
+  header_end_w: 26.0     # ASSUMED: flat end of the isosceles (chamfered) header, read off report Fig 38(c)
+  header_h: 22.0         # fluid-domain height [4.1.8]
+  pipe_d: 20.0           # inlet and outlet pipe ID [4.1.8]
+  pipe_len: 25.0         # ASSUMED: modelled stub length above the header
+  material: copper       # [4.1.9.2]
+
+# Geometry evolution. S-numbers are design steps; only S6 is released ("Geometry V1").
+stages:
+  S0:
+    label: Literature baseline
+    base_w: 75.0
+    base_l: 100.0
+    fin_h: 10.0
+    fin_t: 1.0
+    fin_gap: 1.0
+    header: faces          # idealised inlet/outlet faces, 10 mm fluid domain each side
+    header_len: 10.0
+    result: "57.5 C at 1 LPM, 25 C inlet (Fig 9)"
+  S1:
+    label: Height optimised
+    base_w: 75.0
+    base_l: 100.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 1.0
+    header: faces
+    header_len: 10.0
+    result: "55.03 C, minimum of the 10-30 mm sweep (4.1.1)"
+  S2:
+    label: Width trimmed
+    base_w: 50.0
+    base_l: 100.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 1.0
+    header: faces
+    header_len: 10.0
+    result: "55.21 C (+0.15 K) with one third less copper (4.1.2)"
+  S3:
+    label: Length trimmed
+    base_w: 50.0
+    base_l: 50.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 1.0
+    header: faces
+    header_len: 10.0
+    result: "56.30 C, pressure drop 10.24 -> 5.33 Pa (4.1.3)"
+  S4:
+    label: Fins opened up
+    base_w: 50.0
+    base_l: 50.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 3.0
+    header: faces
+    header_len: 10.0
+    result: "71.8 C, 0.73 Pa at 0.5 LPM, 25 C (4.1.4)"
+  S5:
+    label: Isosceles TCIO manifold
+    base_w: 50.0
+    base_l: 50.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 3.0
+    header: isosceles_tcio
+    header_len: 10.0
+    pipe_d: 10.0
+    result: "64.27 C, 45.45 Pa at 0.856 LPM, no TIM (4.1.7)"
+  S6:
+    label: "Geometry V1: 20 mm ports + TIM"
+    base_w: 50.0
+    base_l: 50.0
+    fin_h: 22.0
+    fin_t: 1.0
+    fin_gap: 3.0
+    header: isosceles_tcio
+    header_len: 20.0
+    pipe_d: 20.0
+    result: "71.78 C, 27.9 Pa per sink at 2.25 LPM, 31.48 C inlet (Table 9, DP48)"
+
+# Fin layout rule used by both the CAD and the hand calcs:
+#   n = floor((W - gap) / (t + gap)); the array is centred and the two outer
+#   clearances are c = (W - n*t - (n-1)*gap) / 2.

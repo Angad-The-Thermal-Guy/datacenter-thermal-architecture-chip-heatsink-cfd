@@ -1,0 +1,1491 @@
+{
+  "resistance_network": {
+    "down": {
+      "C4 bumps": 0.0016,
+      "Substrate": 1.28,
+      "BGA": 0.0128,
+      "PCB": 0.5925925925925926,
+      "Ambient convection": 10.0
+    },
+    "up": {
+      "TIM (PG150A)": 0.032,
+      "Heat sink (CFD)": 0.092
+    },
+    "R_down": 11.886992592592593,
+    "R_up": 0.124,
+    "Tj": 72.40975748141827,
+    "q_up": 346.85288291466344,
+    "q_down": 3.1471170853366432,
+    "frac_down": 0.008991763100961838,
+    "ratio_down_over_up": 95.86284348864994,
+    "tim_dT": 11.200000000000001,
+    "tim_share_of_R_up": 0.25806451612903225
+  },
+  "cold_plate": {
+    "flow_map": [
+      {
+        "Q_LPM": 0.25,
+        "theta_cfd": 55.4528,
+        "theta_hand": 59.8813,
+        "dp_cfd": 0.3536,
+        "dp_hand": 0.365,
+        "Re": 25.5183,
+        "Nu": 8.2094,
+        "h": 820.9403,
+        "eta_fin": 0.6136,
+        "G_W_K": 13.7903,
+        "dT_fluid": 20.1223,
+        "theta_err_pct": 7.986,
+        "dp_err_pct": 3.2139
+      },
+      {
+        "Q_LPM": 0.5,
+        "theta_cfd": 46.8805,
+        "theta_hand": 53.4987,
+        "dp_cfd": 0.7311,
+        "dp_hand": 0.7492,
+        "Re": 51.0366,
+        "Nu": 8.8082,
+        "h": 880.8217,
+        "eta_fin": 0.5987,
+        "G_W_K": 14.4794,
+        "dT_fluid": 10.0612,
+        "theta_err_pct": 14.1173,
+        "dp_err_pct": 2.4815
+      },
+      {
+        "Q_LPM": 0.75,
+        "theta_cfd": 43.5681,
+        "theta_hand": 50.7332,
+        "dp_cfd": 1.1319,
+        "dp_hand": 1.1524,
+        "Re": 76.555,
+        "Nu": 9.3481,
+        "h": 934.8057,
+        "eta_fin": 0.5861,
+        "G_W_K": 15.0814,
+        "dT_fluid": 6.7074,
+        "theta_err_pct": 16.4458,
+        "dp_err_pct": 1.814
+      },
+      {
+        "Q_LPM": 1.0,
+        "theta_cfd": 41.7321,
+        "theta_hand": 48.9871,
+        "dp_cfd": 1.5567,
+        "dp_hand": 1.5745,
+        "Re": 102.0733,
+        "Nu": 9.8434,
+        "h": 984.3356,
+        "eta_fin": 0.5751,
+        "G_W_K": 15.619,
+        "dT_fluid": 5.0306,
+        "theta_err_pct": 17.3846,
+        "dp_err_pct": 1.1418
+      },
+      {
+        "Q_LPM": 2.0,
+        "theta_cfd": 38.6079,
+        "theta_hand": 45.1423,
+        "dp_cfd": 3.5183,
+        "dp_hand": 3.4505,
+        "Re": 204.1465,
+        "Nu": 11.5312,
+        "h": 1153.1242,
+        "eta_fin": 0.5414,
+        "G_W_K": 17.3578,
+        "dT_fluid": 2.5153,
+        "theta_err_pct": 16.9251,
+        "dp_err_pct": -1.9284
+      },
+      {
+        "Q_LPM": 3.0,
+        "theta_cfd": 37.4178,
+        "theta_hand": 43.0182,
+        "dp_cfd": 5.9349,
+        "dp_hand": 5.6263,
+        "Re": 306.2198,
+        "Nu": 12.9268,
+        "h": 1292.6819,
+        "eta_fin": 0.5173,
+        "G_W_K": 18.7029,
+        "dT_fluid": 1.6769,
+        "theta_err_pct": 14.9671,
+        "dp_err_pct": -5.1995
+      },
+      {
+        "Q_LPM": 4.0,
+        "theta_cfd": 36.7927,
+        "theta_hand": 41.5507,
+        "dp_cfd": 8.7358,
+        "dp_hand": 8.103,
+        "Re": 408.2931,
+        "Nu": 14.143,
+        "h": 1414.2957,
+        "eta_fin": 0.4985,
+        "G_W_K": 19.8182,
+        "dT_fluid": 1.2576,
+        "theta_err_pct": 12.9317,
+        "dp_err_pct": -7.2435
+      },
+      {
+        "Q_LPM": 6.0,
+        "theta_cfd": 36.1571,
+        "theta_hand": 39.5395,
+        "dp_cfd": 15.4072,
+        "dp_hand": 13.9626,
+        "Re": 612.4396,
+        "Nu": 16.2324,
+        "h": 1623.2373,
+        "eta_fin": 0.4701,
+        "G_W_K": 21.6311,
+        "dT_fluid": 0.8384,
+        "theta_err_pct": 9.3546,
+        "dp_err_pct": -9.3761
+      },
+      {
+        "Q_LPM": 8.0,
+        "theta_cfd": 35.8423,
+        "theta_hand": 38.1569,
+        "dp_cfd": 23.7258,
+        "dp_hand": 21.0202,
+        "Re": 816.5861,
+        "Nu": 18.0229,
+        "h": 1802.2886,
+        "eta_fin": 0.449,
+        "G_W_K": 23.0981,
+        "dT_fluid": 0.6288,
+        "theta_err_pct": 6.4575,
+        "dp_err_pct": -11.4034
+      },
+      {
+        "Q_LPM": 10.0,
+        "theta_cfd": 35.6572,
+        "theta_hand": 37.1117,
+        "dp_cfd": 33.5324,
+        "dp_hand": 29.2364,
+        "Re": 1020.7327,
+        "Nu": 19.6134,
+        "h": 1961.3398,
+        "eta_fin": 0.4323,
+        "G_W_K": 24.3454,
+        "dT_fluid": 0.5031,
+        "theta_err_pct": 4.0789,
+        "dp_err_pct": -12.8115
+      }
+    ],
+    "flow_map_theta_err_pct_range": [
+      4.078900577094436,
+      17.38458809561715
+    ],
+    "flow_map_dp_err_pct_range": [
+      -12.811510362306493,
+      3.213913474639466
+    ],
+    "conductance_flow_exponent": 0.15407781151167182,
+    "fin_geometry": [
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 34.0315,
+        "dp_cfd": 2.5896,
+        "n_fins": 32,
+        "theta_hand": 31.007,
+        "dp_hand": 6.9619,
+        "dp_ratio_hand_over_cfd": 2.6884
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 31.2024,
+        "dp_cfd": 3.8919,
+        "n_fins": 32,
+        "theta_hand": 29.2588,
+        "dp_hand": 10.4854,
+        "dp_ratio_hand_over_cfd": 2.6942
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 29.6514,
+        "dp_cfd": 5.2637,
+        "n_fins": 32,
+        "theta_hand": 28.3507,
+        "dp_hand": 14.0374,
+        "dp_ratio_hand_over_cfd": 2.6668
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 42.6476,
+        "dp_cfd": 1.1438,
+        "n_fins": 19,
+        "theta_hand": 43.2951,
+        "dp_hand": 1.528,
+        "dp_ratio_hand_over_cfd": 1.3359
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 39.7759,
+        "dp_cfd": 1.7272,
+        "n_fins": 19,
+        "theta_hand": 41.2522,
+        "dp_hand": 2.3179,
+        "dp_ratio_hand_over_cfd": 1.342
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 38.2198,
+        "dp_cfd": 2.3463,
+        "n_fins": 19,
+        "theta_hand": 40.0816,
+        "dp_hand": 3.1249,
+        "dp_ratio_hand_over_cfd": 1.3318
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 53.6302,
+        "dp_cfd": 0.6273,
+        "n_fins": 13,
+        "theta_hand": 55.8,
+        "dp_hand": 0.6655,
+        "dp_ratio_hand_over_cfd": 1.0608
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 49.963,
+        "dp_cfd": 0.9558,
+        "n_fins": 13,
+        "theta_hand": 53.1322,
+        "dp_hand": 1.0193,
+        "dp_ratio_hand_over_cfd": 1.0664
+      },
+      {
+        "fin_thickness_mm": 0.5,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 47.7724,
+        "dp_cfd": 1.31,
+        "n_fins": 13,
+        "theta_hand": 51.4537,
+        "dp_hand": 1.387,
+        "dp_ratio_hand_over_cfd": 1.0588
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 32.6803,
+        "dp_cfd": 2.9447,
+        "n_fins": 28,
+        "theta_hand": 30.7982,
+        "dp_hand": 7.8001,
+        "dp_ratio_hand_over_cfd": 2.6489
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 29.9332,
+        "dp_cfd": 4.436,
+        "n_fins": 28,
+        "theta_hand": 29.0421,
+        "dp_hand": 11.7583,
+        "dp_ratio_hand_over_cfd": 2.6506
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 28.4975,
+        "dp_cfd": 6.0156,
+        "n_fins": 28,
+        "theta_hand": 28.1266,
+        "dp_hand": 15.755,
+        "dp_ratio_hand_over_cfd": 2.619
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 40.5994,
+        "dp_cfd": 1.2069,
+        "n_fins": 17,
+        "theta_hand": 42.7308,
+        "dp_hand": 1.6286,
+        "dp_ratio_hand_over_cfd": 1.3494
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 37.814,
+        "dp_cfd": 1.8269,
+        "n_fins": 17,
+        "theta_hand": 40.6656,
+        "dp_hand": 2.4736,
+        "dp_ratio_hand_over_cfd": 1.354
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 36.3079,
+        "dp_cfd": 2.4872,
+        "n_fins": 17,
+        "theta_hand": 39.477,
+        "dp_hand": 3.339,
+        "dp_ratio_hand_over_cfd": 1.3425
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 49.4403,
+        "dp_cfd": 0.6761,
+        "n_fins": 12,
+        "theta_hand": 54.4576,
+        "dp_hand": 0.6984,
+        "dp_ratio_hand_over_cfd": 1.0329
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 46.1146,
+        "dp_cfd": 1.0344,
+        "n_fins": 12,
+        "theta_hand": 51.76,
+        "dp_hand": 1.0714,
+        "dp_ratio_hand_over_cfd": 1.0359
+      },
+      {
+        "fin_thickness_mm": 0.7,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 44.151,
+        "dp_cfd": 1.424,
+        "n_fins": 12,
+        "theta_hand": 50.0627,
+        "dp_hand": 1.4602,
+        "dp_ratio_hand_over_cfd": 1.0254
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 31.8871,
+        "dp_cfd": 3.493,
+        "n_fins": 24,
+        "theta_hand": 30.789,
+        "dp_hand": 9.1475,
+        "dp_ratio_hand_over_cfd": 2.6188
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 29.2374,
+        "dp_cfd": 5.2776,
+        "n_fins": 24,
+        "theta_hand": 29.0184,
+        "dp_hand": 13.8097,
+        "dp_ratio_hand_over_cfd": 2.6166
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 1.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 27.8791,
+        "dp_cfd": 7.1795,
+        "n_fins": 24,
+        "theta_hand": 28.0895,
+        "dp_hand": 18.5306,
+        "dp_ratio_hand_over_cfd": 2.581
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 38.3276,
+        "dp_cfd": 1.376,
+        "n_fins": 16,
+        "theta_hand": 41.4206,
+        "dp_hand": 1.8355,
+        "dp_ratio_hand_over_cfd": 1.334
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 35.768,
+        "dp_cfd": 2.0837,
+        "n_fins": 16,
+        "theta_hand": 39.3223,
+        "dp_hand": 2.7955,
+        "dp_ratio_hand_over_cfd": 1.3416
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 2.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 34.418,
+        "dp_cfd": 2.8401,
+        "n_fins": 16,
+        "theta_hand": 38.1081,
+        "dp_hand": 3.7835,
+        "dp_ratio_hand_over_cfd": 1.3322
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.5,
+        "theta_cfd": 46.8805,
+        "dp_cfd": 0.7311,
+        "n_fins": 11,
+        "theta_hand": 53.4987,
+        "dp_hand": 0.7492,
+        "dp_ratio_hand_over_cfd": 1.0248
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 0.75,
+        "theta_cfd": 43.6271,
+        "dp_cfd": 1.1217,
+        "n_fins": 11,
+        "theta_hand": 50.7332,
+        "dp_hand": 1.1524,
+        "dp_ratio_hand_over_cfd": 1.0273
+      },
+      {
+        "fin_thickness_mm": 1.0,
+        "fin_gap_mm": 3.0,
+        "flow_per_chip_LPM": 1.0,
+        "theta_cfd": 41.7549,
+        "dp_cfd": 1.5497,
+        "n_fins": 11,
+        "theta_hand": 48.9871,
+        "dp_hand": 1.5745,
+        "dp_ratio_hand_over_cfd": 1.016
+      }
+    ],
+    "height": [
+      {
+        "H_mm": 10,
+        "T_cfd": 57.5,
+        "T_hand": 54.8905,
+        "dp_cfd": 20.62,
+        "dp_hand": 57.4474,
+        "eta_fin": 0.7078,
+        "mL": 1.1599,
+        "h": 2365.0298
+      },
+      {
+        "H_mm": 12,
+        "T_cfd": 56.44,
+        "T_hand": 54.0016,
+        "dp_cfd": 16.88,
+        "dp_hand": 47.2031,
+        "eta_fin": 0.6396,
+        "mL": 1.3759,
+        "h": 2348.0701
+      },
+      {
+        "H_mm": 14,
+        "T_cfd": 55.78,
+        "T_hand": 53.4326,
+        "dp_cfd": 14.25,
+        "dp_hand": 40.0552,
+        "eta_fin": 0.5782,
+        "mL": 1.5919,
+        "h": 2335.8831
+      },
+      {
+        "H_mm": 16,
+        "T_cfd": 55.39,
+        "T_hand": 53.0644,
+        "dp_cfd": 12.29,
+        "dp_hand": 34.7852,
+        "eta_fin": 0.5241,
+        "mL": 1.8079,
+        "h": 2326.7138
+      },
+      {
+        "H_mm": 18,
+        "T_cfd": 55.15,
+        "T_hand": 52.824,
+        "dp_cfd": 10.86,
+        "dp_hand": 30.7396,
+        "eta_fin": 0.4771,
+        "mL": 2.0239,
+        "h": 2319.5722
+      },
+      {
+        "H_mm": 20,
+        "T_cfd": 55.09,
+        "T_hand": 52.6658,
+        "dp_cfd": 9.66,
+        "dp_hand": 27.5362,
+        "eta_fin": 0.4364,
+        "mL": 2.24,
+        "h": 2313.8579
+      },
+      {
+        "H_mm": 22,
+        "T_cfd": 55.03,
+        "T_hand": 52.5609,
+        "dp_cfd": 8.79,
+        "dp_hand": 24.9371,
+        "eta_fin": 0.4012,
+        "mL": 2.456,
+        "h": 2309.1854
+      },
+      {
+        "H_mm": 24,
+        "T_cfd": 55.07,
+        "T_hand": 52.4905,
+        "dp_cfd": 8.01,
+        "dp_hand": 22.786,
+        "eta_fin": 0.3707,
+        "mL": 2.6721,
+        "h": 2305.2962
+      },
+      {
+        "H_mm": 26,
+        "T_cfd": 55.16,
+        "T_hand": 52.4428,
+        "dp_cfd": 7.36,
+        "dp_hand": 20.9763,
+        "eta_fin": 0.3441,
+        "mL": 2.8882,
+        "h": 2302.0105
+      },
+      {
+        "H_mm": 28,
+        "T_cfd": 55.26,
+        "T_hand": 52.4099,
+        "dp_cfd": 6.8,
+        "dp_hand": 19.4329,
+        "eta_fin": 0.3208,
+        "mL": 3.1042,
+        "h": 2299.1995
+      },
+      {
+        "H_mm": 30,
+        "T_cfd": 55.43,
+        "T_hand": 52.3869,
+        "dp_cfd": 6.31,
+        "dp_hand": 18.1009,
+        "eta_fin": 0.3004,
+        "mL": 3.3203,
+        "h": 2296.7682
+      }
+    ],
+    "height_knee_mm": 18.322194250335656,
+    "length": [
+      {
+        "L_mm": 25,
+        "T_cfd": 62.85,
+        "T_hand": 54.9543,
+        "dp_cfd": 2.88,
+        "dp_hand": 9.4997
+      },
+      {
+        "L_mm": 50,
+        "T_cfd": 56.3,
+        "T_hand": 53.0895,
+        "dp_cfd": 5.33,
+        "dp_hand": 18.5306
+      },
+      {
+        "L_mm": 75,
+        "T_cfd": 55.38,
+        "T_hand": 52.956,
+        "dp_cfd": 7.78,
+        "dp_hand": 27.5605
+      },
+      {
+        "L_mm": 100,
+        "T_cfd": 55.21,
+        "T_hand": 52.9472,
+        "dp_cfd": 10.24,
+        "dp_hand": 36.5902
+      },
+      {
+        "L_mm": 125,
+        "T_cfd": 55.17,
+        "T_hand": 52.9196,
+        "dp_cfd": 12.69,
+        "dp_hand": 45.6197
+      },
+      {
+        "L_mm": 150,
+        "T_cfd": 55.17,
+        "T_hand": 52.8651,
+        "dp_cfd": 15.14,
+        "dp_hand": 54.6492
+      }
+    ],
+    "width_hand_dT_K": 0.38629714763263934,
+    "bejan_gap_mm": 2.262466041789312,
+    "material_hand_dT_K": 23.42349739732594,
+    "pitch_choice": {
+      "T_pitch4": 71.88047,
+      "dp_pitch4": 0.73105142,
+      "T_pitch2": 56.88705,
+      "dp_pitch2": 3.4930296999999997,
+      "dp_ratio": 4.778090301773847
+    }
+  },
+  "manifold": {
+    "q_lpm": 0.856,
+    "core_dp_Pa": 1.3037102701198238,
+    "pipes": [
+      {
+        "pipe_d_mm": 10,
+        "v_pipe_m_s": 0.18164884171554987,
+        "jet_dynamic_pressure_Pa": 16.468454176773506,
+        "core_dp_Pa": 1.3037102701198238,
+        "N": 0.07916409494939289,
+        "cfd_dp_Pa": 55.46,
+        "cfd_Tmax_C": 75.45
+      },
+      {
+        "pipe_d_mm": 15,
+        "v_pipe_m_s": 0.0807328185402444,
+        "jet_dynamic_pressure_Pa": 3.2530279855355086,
+        "core_dp_Pa": 1.3037102701198238,
+        "N": 0.40076823068130135,
+        "cfd_dp_Pa": 42.74,
+        "cfd_Tmax_C": 75.91
+      },
+      {
+        "pipe_d_mm": 20,
+        "v_pipe_m_s": 0.04541221042888747,
+        "jet_dynamic_pressure_Pa": 1.029278386048344,
+        "core_dp_Pa": 1.3037102701198238,
+        "N": 1.2666255191902862,
+        "cfd_dp_Pa": 5.005,
+        "cfd_Tmax_C": 76.54
+      }
+    ],
+    "a_vs_g": {
+      "dT_K": 0.8399999999999963,
+      "ddp_Pa": 4.349999999999994
+    },
+    "vanes_vs_a": {
+      "dT_K": 4.730000000000004,
+      "ddp_Pa": -26.910000000000004
+    }
+  },
+  "superposition": {
+    "sweep1": {
+      "runs": 82,
+      "unique_operating_points": 27,
+      "median_spread_K": 3.000000003794412e-05,
+      "max_spread_K": 0.17802000000000362,
+      "table": [
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 4,
+          "theta_mean": 34.032,
+          "theta_min": 33.92,
+          "theta_max": 34.098,
+          "dp_min": 2.59,
+          "dp_max": 2.59,
+          "theta_spread_K": 0.178
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 31.202,
+          "theta_min": 31.202,
+          "theta_max": 31.203,
+          "dp_min": 3.892,
+          "dp_max": 3.892,
+          "theta_spread_K": 0.001
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 29.651,
+          "theta_min": 29.651,
+          "theta_max": 29.652,
+          "dp_min": 5.264,
+          "dp_max": 5.264,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 42.648,
+          "theta_min": 42.647,
+          "theta_max": 42.648,
+          "dp_min": 1.144,
+          "dp_max": 1.144,
+          "theta_spread_K": 0.001
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 39.776,
+          "theta_min": 39.776,
+          "theta_max": 39.776,
+          "dp_min": 1.727,
+          "dp_max": 1.727,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 38.22,
+          "theta_min": 38.22,
+          "theta_max": 38.22,
+          "dp_min": 2.346,
+          "dp_max": 2.346,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 53.63,
+          "theta_min": 53.63,
+          "theta_max": 53.63,
+          "dp_min": 0.627,
+          "dp_max": 0.627,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 49.963,
+          "theta_min": 49.963,
+          "theta_max": 49.963,
+          "dp_min": 0.956,
+          "dp_max": 0.956,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.5,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 47.772,
+          "theta_min": 47.772,
+          "theta_max": 47.772,
+          "dp_min": 1.31,
+          "dp_max": 1.31,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 32.68,
+          "theta_min": 32.68,
+          "theta_max": 32.68,
+          "dp_min": 2.945,
+          "dp_max": 2.945,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 29.933,
+          "theta_min": 29.933,
+          "theta_max": 29.933,
+          "dp_min": 4.436,
+          "dp_max": 4.436,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 28.498,
+          "theta_min": 28.498,
+          "theta_max": 28.498,
+          "dp_min": 6.016,
+          "dp_max": 6.016,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 40.599,
+          "theta_min": 40.599,
+          "theta_max": 40.599,
+          "dp_min": 1.207,
+          "dp_max": 1.207,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 37.814,
+          "theta_min": 37.814,
+          "theta_max": 37.814,
+          "dp_min": 1.827,
+          "dp_max": 1.827,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 36.308,
+          "theta_min": 36.308,
+          "theta_max": 36.308,
+          "dp_min": 2.487,
+          "dp_max": 2.487,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 49.44,
+          "theta_min": 49.44,
+          "theta_max": 49.44,
+          "dp_min": 0.676,
+          "dp_max": 0.676,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 46.115,
+          "theta_min": 46.115,
+          "theta_max": 46.115,
+          "dp_min": 1.034,
+          "dp_max": 1.034,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 0.7,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 44.151,
+          "theta_min": 44.151,
+          "theta_max": 44.151,
+          "dp_min": 1.424,
+          "dp_max": 1.424,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 31.887,
+          "theta_min": 31.887,
+          "theta_max": 31.887,
+          "dp_min": 3.493,
+          "dp_max": 3.493,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 29.237,
+          "theta_min": 29.237,
+          "theta_max": 29.237,
+          "dp_min": 5.278,
+          "dp_max": 5.278,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 1.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 27.879,
+          "theta_min": 27.879,
+          "theta_max": 27.879,
+          "dp_min": 7.179,
+          "dp_max": 7.179,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 38.328,
+          "theta_min": 38.328,
+          "theta_max": 38.328,
+          "dp_min": 1.376,
+          "dp_max": 1.376,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 35.768,
+          "theta_min": 35.768,
+          "theta_max": 35.768,
+          "dp_min": 2.084,
+          "dp_max": 2.084,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 2.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 34.418,
+          "theta_min": 34.418,
+          "theta_max": 34.418,
+          "dp_min": 2.84,
+          "dp_max": 2.84,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 3,
+          "theta_mean": 46.88,
+          "theta_min": 46.88,
+          "theta_max": 46.88,
+          "dp_min": 0.731,
+          "dp_max": 0.731,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 3,
+          "theta_mean": 43.627,
+          "theta_min": 43.627,
+          "theta_max": 43.627,
+          "dp_min": 1.122,
+          "dp_max": 1.122,
+          "theta_spread_K": 0.0
+        },
+        {
+          "fin_thickness_mm": 1.0,
+          "fin_gap_mm": 3.0,
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 3,
+          "theta_mean": 41.755,
+          "theta_min": 41.755,
+          "theta_max": 41.755,
+          "dp_min": 1.55,
+          "dp_max": 1.55,
+          "theta_spread_K": 0.0
+        }
+      ]
+    },
+    "sweep2": {
+      "runs": 60,
+      "unique_operating_points": 10,
+      "median_spread_K": 4.9999999873762135e-06,
+      "max_spread_K": 0.0011200000000144428,
+      "table": [
+        {
+          "flow_per_chip_LPM": 0.25,
+          "n_runs": 6,
+          "theta_mean": 55.453,
+          "theta_min": 55.452,
+          "theta_max": 55.453,
+          "dp_min": 0.354,
+          "dp_max": 0.354,
+          "theta_spread_K": 0.001
+        },
+        {
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 6,
+          "theta_mean": 46.88,
+          "theta_min": 46.88,
+          "theta_max": 46.881,
+          "dp_min": 0.731,
+          "dp_max": 0.731,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 6,
+          "theta_mean": 43.568,
+          "theta_min": 43.568,
+          "theta_max": 43.568,
+          "dp_min": 1.132,
+          "dp_max": 1.132,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 6,
+          "theta_mean": 41.732,
+          "theta_min": 41.732,
+          "theta_max": 41.732,
+          "dp_min": 1.557,
+          "dp_max": 1.557,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 2.0,
+          "n_runs": 6,
+          "theta_mean": 38.608,
+          "theta_min": 38.608,
+          "theta_max": 38.608,
+          "dp_min": 3.518,
+          "dp_max": 3.518,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 3.0,
+          "n_runs": 6,
+          "theta_mean": 37.418,
+          "theta_min": 37.418,
+          "theta_max": 37.418,
+          "dp_min": 5.935,
+          "dp_max": 5.935,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 4.0,
+          "n_runs": 6,
+          "theta_mean": 36.793,
+          "theta_min": 36.793,
+          "theta_max": 36.793,
+          "dp_min": 8.736,
+          "dp_max": 8.736,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 6.0,
+          "n_runs": 6,
+          "theta_mean": 36.157,
+          "theta_min": 36.157,
+          "theta_max": 36.157,
+          "dp_min": 15.407,
+          "dp_max": 15.407,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 8.0,
+          "n_runs": 6,
+          "theta_mean": 35.842,
+          "theta_min": 35.842,
+          "theta_max": 35.842,
+          "dp_min": 23.726,
+          "dp_max": 23.726,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 10.0,
+          "n_runs": 6,
+          "theta_mean": 35.657,
+          "theta_min": 35.657,
+          "theta_max": 35.657,
+          "dp_min": 33.532,
+          "dp_max": 33.532,
+          "theta_spread_K": 0.0
+        }
+      ]
+    },
+    "sweep3": {
+      "runs": 46,
+      "unique_operating_points": 10,
+      "median_spread_K": 1.9999999977926564e-05,
+      "max_spread_K": 0.3688099999999963,
+      "table": [
+        {
+          "flow_per_chip_LPM": 0.25,
+          "n_runs": 5,
+          "theta_mean": 61.289,
+          "theta_min": 61.188,
+          "theta_max": 61.412,
+          "dp_min": 0.879,
+          "dp_max": 0.906,
+          "theta_spread_K": 0.224
+        },
+        {
+          "flow_per_chip_LPM": 0.5,
+          "n_runs": 5,
+          "theta_mean": 51.958,
+          "theta_min": 51.958,
+          "theta_max": 51.958,
+          "dp_min": 2.231,
+          "dp_max": 2.231,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 0.75,
+          "n_runs": 5,
+          "theta_mean": 48.009,
+          "theta_min": 48.009,
+          "theta_max": 48.009,
+          "dp_min": 4.252,
+          "dp_max": 4.252,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 1.0,
+          "n_runs": 5,
+          "theta_mean": 45.729,
+          "theta_min": 45.729,
+          "theta_max": 45.729,
+          "dp_min": 6.803,
+          "dp_max": 6.803,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 2.0,
+          "n_runs": 5,
+          "theta_mean": 41.519,
+          "theta_min": 41.389,
+          "theta_max": 41.757,
+          "dp_min": 22.557,
+          "dp_max": 22.845,
+          "theta_spread_K": 0.369
+        },
+        {
+          "flow_per_chip_LPM": 3.001,
+          "n_runs": 4,
+          "theta_mean": 39.882,
+          "theta_min": 39.882,
+          "theta_max": 39.882,
+          "dp_min": 47.04,
+          "dp_max": 47.04,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 4.002,
+          "n_runs": 5,
+          "theta_mean": 39.066,
+          "theta_min": 39.066,
+          "theta_max": 39.066,
+          "dp_min": 79.41,
+          "dp_max": 79.41,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 6.002,
+          "n_runs": 5,
+          "theta_mean": 38.274,
+          "theta_min": 38.274,
+          "theta_max": 38.275,
+          "dp_min": 164.191,
+          "dp_max": 164.61,
+          "theta_spread_K": 0.001
+        },
+        {
+          "flow_per_chip_LPM": 8.004,
+          "n_runs": 3,
+          "theta_mean": 37.906,
+          "theta_min": 37.906,
+          "theta_max": 37.906,
+          "dp_min": 356.242,
+          "dp_max": 356.242,
+          "theta_spread_K": 0.0
+        },
+        {
+          "flow_per_chip_LPM": 10.004,
+          "n_runs": 3,
+          "theta_mean": 37.704,
+          "theta_min": 37.704,
+          "theta_max": 37.705,
+          "dp_min": 610.289,
+          "dp_max": 655.235,
+          "theta_spread_K": 0.001
+        }
+      ]
+    },
+    "total_runs": 188,
+    "runs_needed": 47
+  },
+  "mesh": {
+    "steps": [
+      {
+        "from_M": 0.85,
+        "to_M": 1.35,
+        "dT_K": -0.9899999999999949,
+        "rel_pct": -1.2909114617290323
+      },
+      {
+        "from_M": 1.35,
+        "to_M": 1.85,
+        "dT_K": -0.21000000000000796,
+        "rel_pct": -0.2774108322325072
+      },
+      {
+        "from_M": 1.85,
+        "to_M": 2.4,
+        "dT_K": -0.23999999999999488,
+        "rel_pct": -0.317922903695847
+      }
+    ],
+    "gci_finest_triplet": {
+      "converged": false,
+      "reason": "differences do not shrink with refinement",
+      "r21": 1.0906360222891953,
+      "r32": 1.1107406172153178
+    },
+    "adopted_mesh_M": 1.35,
+    "change_adopted_to_finest_K": -0.45000000000000284
+  },
+  "blade": {
+    "report_scattered": {
+      "config": "4Px2S",
+      "Qb_LPM": 9.0,
+      "Qchip_LPM": 2.25,
+      "dT_chip": 2.23957358518938,
+      "Tin_last": 31.63957358518938,
+      "Tmax": 72.77275033698663,
+      "feasible": true,
+      "dp_QD": 213.38005476458844,
+      "dp_HS": 53.843970413034754,
+      "dp_minor": 36.52334853764194,
+      "dp_fric": 19.89215337859629,
+      "dp_total": 323.6395270938614,
+      "P_pump_W": 0.07538187742869441,
+      "Re_QD": 8463.43453864506,
+      "Re_header": 5348.679042560213,
+      "Re_branch": 2674.3395212801065,
+      "f_QD": 0.0372175721031735,
+      "f_header": 0.039427951965059806,
+      "f_branch": 0.04976674327323088,
+      "D_QD": 0.025279,
+      "D_header": 0.04
+    },
+    "report_physics": {
+      "config": "4Px2S",
+      "Qb_LPM": 9.0,
+      "Qchip_LPM": 2.25,
+      "dT_chip": 2.23957358518938,
+      "Tin_last": 31.63957358518938,
+      "Tmax": 72.61903691655384,
+      "feasible": true,
+      "dp_QD": 213.38005476458844,
+      "dp_HS": 53.843970413034754,
+      "dp_minor": 36.52334853764194,
+      "dp_fric": 19.89215337859629,
+      "dp_total": 323.6395270938614,
+      "P_pump_W": 0.07538187742869441,
+      "Re_QD": 8463.43453864506,
+      "Re_header": 5348.679042560213,
+      "Re_branch": 2674.3395212801065,
+      "f_QD": 0.0372175721031735,
+      "f_header": 0.039427951965059806,
+      "f_branch": 0.04976674327323088,
+      "D_QD": 0.025279,
+      "D_header": 0.04
+    },
+    "all_scattered": {
+      "config": "4Px2S",
+      "Qb_LPM": 8.5,
+      "Qchip_LPM": 2.125,
+      "dT_chip": 2.3713132078475785,
+      "Tin_last": 31.771313207847577,
+      "Tmax": 72.70171288494377,
+      "feasible": true,
+      "dp_QD": 192.57744431220462,
+      "dp_HS": 50.39483012003202,
+      "dp_minor": 32.57792508450161,
+      "dp_fric": 17.985575090034132,
+      "dp_total": 293.5357746067724,
+      "P_pump_W": 0.06457179306825998,
+      "Re_QD": 7993.243730942559,
+      "Re_header": 5051.530206862424,
+      "Re_branch": 2525.765103431212,
+      "f_QD": 0.037621724720064836,
+      "f_header": 0.04000389997715409,
+      "f_branch": 0.05057258908716943,
+      "D_QD": 0.025279,
+      "D_header": 0.04
+    },
+    "all_physics": {
+      "config": "4Px2S",
+      "Qb_LPM": 8.5,
+      "Qchip_LPM": 2.125,
+      "dT_chip": 2.3713132078475785,
+      "Tin_last": 31.771313207847577,
+      "Tmax": 72.7951631199535,
+      "feasible": true,
+      "dp_QD": 192.57744431220462,
+      "dp_HS": 50.39483012003202,
+      "dp_minor": 32.57792508450161,
+      "dp_fric": 17.985575090034132,
+      "dp_total": 293.5357746067724,
+      "P_pump_W": 0.06457179306825998,
+      "Re_QD": 7993.243730942559,
+      "Re_header": 5051.530206862424,
+      "Re_branch": 2525.765103431212,
+      "f_QD": 0.037621724720064836,
+      "f_header": 0.04000389997715409,
+      "f_branch": 0.05057258908716943,
+      "D_QD": 0.025279,
+      "D_header": 0.04
+    }
+  },
+  "sensitivity": {
+    "blade": [
+      {
+        "parameter": "baseline",
+        "factor": 1.0,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 75.38187742869441
+      },
+      {
+        "parameter": "qd",
+        "factor": 0.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 50.53171577132775
+      },
+      {
+        "parameter": "qd",
+        "factor": 1.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 100.23203908606108
+      },
+      {
+        "parameter": "minor",
+        "factor": 0.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 71.12838186918643
+      },
+      {
+        "parameter": "minor",
+        "factor": 1.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 79.6353729882024
+      },
+      {
+        "parameter": "heat_sink_dp",
+        "factor": 0.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 69.11122870046833
+      },
+      {
+        "parameter": "heat_sink_dp",
+        "factor": 1.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 81.65252615692052
+      },
+      {
+        "parameter": "roughness",
+        "factor": 0.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 75.17508804756358
+      },
+      {
+        "parameter": "roughness",
+        "factor": 1.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 75.58315749393826
+      },
+      {
+        "parameter": "pump x motor efficiency",
+        "factor": 0.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 150.76375485738882
+      },
+      {
+        "parameter": "pump x motor efficiency",
+        "factor": 1.5,
+        "config": "4Px2S",
+        "Qb_LPM": 9.0,
+        "P_mW": 50.25458495246295
+      },
+      {
+        "parameter": "blade inlet temperature (C)",
+        "factor": 28.4,
+        "config": "4Px2S",
+        "Qb_LPM": 8.0,
+        "P_mW": 54.44804051579739
+      },
+      {
+        "parameter": "blade inlet temperature (C)",
+        "factor": 30.4,
+        "config": "4Px2S",
+        "Qb_LPM": 10.5,
+        "P_mW": 115.41067959747869
+      }
+    ],
+    "cold_plate": [
+      {
+        "parameter": "base thickness 3 mm",
+        "factor": 0.5,
+        "theta": 54.23134610268098,
+        "delta_K": 9.713110746555827
+      },
+      {
+        "parameter": "base thickness 3 mm",
+        "factor": 1.5,
+        "theta": 41.29589807331227,
+        "delta_K": -3.2223372828128802
+      },
+      {
+        "parameter": "hot-spot position x_ref 0.5",
+        "factor": 0.5,
+        "theta": 43.95928248501901,
+        "delta_K": -0.5589528711061433
+      },
+      {
+        "parameter": "hot-spot position x_ref 0.5",
+        "factor": 1.5,
+        "theta": 45.07718822723129,
+        "delta_K": 0.5589528711061362
+      }
+    ]
+  }
+}

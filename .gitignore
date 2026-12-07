@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Fluent / Workbench outputs (large; not versioned)
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.msh
+*.msh.h5
+*.cdat
+*.cxa
+*.trn
+*.wbpj
+*_files/
+fluent*.log
+cleanup-fluent-*.sh
+# OS
+.DS_Store
+Thumbs.db

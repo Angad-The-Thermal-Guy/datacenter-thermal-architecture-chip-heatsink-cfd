@@ -1,0 +1,12 @@
+fin_height_mm,max_chip_temp_C,pressure_drop_Pa,source
+10,57.50,20.62,digitized from report Fig 9
+12,56.44,16.88,digitized from report Fig 9
+14,55.78,14.25,digitized from report Fig 9
+16,55.39,12.29,digitized from report Fig 9
+18,55.15,10.86,digitized from report Fig 9
+20,55.09,9.66,digitized from report Fig 9
+22,55.03,8.79,temperature stated in report text; pressure digitized
+24,55.07,8.01,digitized from report Fig 9
+26,55.16,7.36,digitized from report Fig 9
+28,55.26,6.80,digitized from report Fig 9
+30,55.43,6.31,digitized from report Fig 9

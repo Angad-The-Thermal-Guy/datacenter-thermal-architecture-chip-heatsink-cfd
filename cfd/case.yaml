@@ -1,0 +1,44 @@
+# Fluent case as run in the project (report sections 3.1, 3.3, 3.4) for the final cold plate
+# (Geometry V1, stage S6). Values marked ASSUMED are not stated in the report.
+solver:
+  software: Ansys Fluent 2025 R2 (Student)
+  type: pressure-based, steady, absolute velocity formulation
+  energy: on (conjugate heat transfer, solid + fluid)
+  viscous: laminar            # Re < 2300 everywhere in the fins (230 at 2.25 LPM)
+  gravity: off                # ASSUMED (forced convection dominates; Ri << 1)
+materials:
+  water: {rho: 998.2, cp: 4182, k: 0.6, mu: 1.003e-3}   # ASSUMED Fluent default water-liquid
+  copper: {rho: 8978, cp: 381, k: 387.6}                 # report Table 1
+  aluminium: {rho: 2719, cp: 871, k: 202.4}              # report Table 1 (material study only)
+  silicon: {rho: 2330, cp: 715, k: 150}                  # report Table 1
+  tim_pg150a: {rho: 3000, cp: 815, k: 15, thickness_m: 3.0e-4}   # report Table 1, 4.1.9.1
+boundary_conditions:
+  inlet:  {type: velocity-inlet, from: volume flow per plate, pipe_d_m: 0.020, T_in_K: 302.55}   # 29.4 C blade supply
+  outlet: {type: pressure-outlet, gauge_Pa: 0}
+  heat_source: {type: wall heat flux, surface: die footprint 25 x 25 mm, q_W_m2: 560000}       # 350 W
+  walls_external: {thermal: adiabatic, momentum: no-slip}
+  solid_fluid_interfaces: coupled
+operating_point:            # final design, 2nd plate in a 4P x 2S branch
+  flow_per_plate_LPM: 2.25
+  inlet_velocity_m_s: 0.1194
+  T_in_plate2_K: 304.63
+methods:
+  coupling: SIMPLE
+  pressure: PRESTO!
+  momentum: first-order upwind
+  energy: first-order upwind
+under_relaxation: {pressure: 0.2, density: 1.0, body_force: 1.0, momentum: 0.6, energy: 1.0}
+convergence:
+  continuity: 1.0e-3
+  momentum: 1.0e-3
+  energy: 1.0e-6
+  monitors: [max die temperature, inlet area-weighted static pressure]
+mesh:
+  cells: 1.35e6             # adopted after the 0.85 / 1.35 / 1.85 / 2.4 M study (report Fig 3)
+  type: tetrahedral fluid + swept solid layers (report Fig 4)
+validation:
+  reference: Tariq et al., liquid-cooled heat sink at 8e-6, 1e-5, 2e-5 m3/s
+  max_deviation_pct: 0.49
+reported_results:           # sweep 3 table, report Table 9
+  plate1: {design_point: DP41, T_in_K: 302.4, Tmax_K: 343.377, dp_Pa: 27.888}
+  plate2: {design_point: DP48, T_in_K: 304.63, Tmax_K: 344.932, dp_Pa: 27.888}

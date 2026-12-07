@@ -1,0 +1,190 @@
+{
+  "tolerance_rel": 1e-06,
+  "units": "mm^3",
+  "stages": {
+    "S0": {
+      "label": "Literature baseline",
+      "n_fins": 37,
+      "bodies": {
+        "sink": {
+          "cad": 59500.0,
+          "analytic": 59500.0,
+          "rel_error": 4.891e-16
+        },
+        "fluid": {
+          "cad": 53000.0,
+          "analytic": 53000.0,
+          "rel_error": 6.864e-16
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S1": {
+      "label": "Height optimised",
+      "n_fins": 37,
+      "bodies": {
+        "sink": {
+          "cad": 103900.0,
+          "analytic": 103900.0,
+          "rel_error": 4.202e-16
+        },
+        "fluid": {
+          "cad": 116600.0,
+          "analytic": 116600.0,
+          "rel_error": 4.118e-15
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S2": {
+      "label": "Width trimmed",
+      "n_fins": 24,
+      "bodies": {
+        "sink": {
+          "cad": 67800.0,
+          "analytic": 67800.0,
+          "rel_error": 6.439e-16
+        },
+        "fluid": {
+          "cad": 79200.0,
+          "analytic": 79200.0,
+          "rel_error": 2.756e-15
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S3": {
+      "label": "Length trimmed",
+      "n_fins": 24,
+      "bodies": {
+        "sink": {
+          "cad": 33900.0,
+          "analytic": 33900.0,
+          "rel_error": 6.439e-16
+        },
+        "fluid": {
+          "cad": 50600.0,
+          "analytic": 50600.0,
+          "rel_error": 1.869e-15
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S4": {
+      "label": "Fins opened up",
+      "n_fins": 11,
+      "bodies": {
+        "sink": {
+          "cad": 19600.0,
+          "analytic": 19600.0,
+          "rel_error": 0.0
+        },
+        "fluid": {
+          "cad": 64900.0,
+          "analytic": 64900.0,
+          "rel_error": 1.345e-15
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S5": {
+      "label": "Isosceles TCIO manifold",
+      "n_fins": 11,
+      "bodies": {
+        "sink": {
+          "cad": 19600.0,
+          "analytic": 19600.0,
+          "rel_error": 0.0
+        },
+        "fluid": {
+          "cad": 63546.990817,
+          "analytic": 63546.990817,
+          "rel_error": 9.16e-16
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    },
+    "S6": {
+      "label": "Geometry V1: 20 mm ports + TIM",
+      "n_fins": 11,
+      "bodies": {
+        "sink": {
+          "cad": 19600.0,
+          "analytic": 19600.0,
+          "rel_error": 0.0
+        },
+        "fluid": {
+          "cad": 92047.963268,
+          "analytic": 92047.963268,
+          "rel_error": 0.0
+        },
+        "tim": {
+          "cad": 187.5,
+          "analytic": 187.5,
+          "rel_error": 3.032e-16
+        },
+        "die": {
+          "cad": 312.5,
+          "analytic": 312.5,
+          "rel_error": 1.819e-16
+        }
+      }
+    }
+  },
+  "worst_rel_error": 4.118e-15,
+  "passed": true
+}

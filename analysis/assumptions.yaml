@@ -1,0 +1,63 @@
+# Every number used by the hand calcs that is NOT stated in the MIE1242 report is marked ASSUMED,
+# with the reason and how much it matters (see analysis/sensitivity.py).
+
+coolant_in_cfd:
+  value: {rho: 998.2, cp: 4182, k: 0.6, mu: 1.003e-3}
+  status: ASSUMED
+  why: >
+    The report says the coolant had constant properties at a representative temperature but does not
+    list them. Fluent's default water-liquid is the natural default for a laminar parametric study.
+    With these values the hand-calc pressure drop matches the CFD within 3 % at 0.25-1 LPM.
+
+coolant_in_blade_algorithm:
+  value: {rho: 997, cp: 4180, mu: 8.9e-4}
+  status: REPORT (4.1.6.1)
+
+base_thickness_mm:
+  value: 3.0
+  status: ASSUMED
+  why: Table 1 gives a 50 x 50 x 25 mm envelope with 22 mm fins.
+  sensitivity: "+/-50 % changes the hand-calc theta by -3.2 / +9.7 K at 2.25 LPM (spreading resistance)."
+
+header_end_width_mm:
+  value: 26.0
+  status: ASSUMED
+  why: Read off the dimensioned top view (report Fig 38c); used only by the CAD rebuild.
+
+pipe_stub_length_mm:
+  value: 25.0
+  status: ASSUMED
+  why: Not given; used only by the CAD rebuild and renders.
+
+hot_spot_reference_x_ref:
+  value: 0.5
+  status: ASSUMED
+  why: >
+    The hottest point sits over the chip centre, where the coolant has absorbed about half the heat.
+  sensitivity: "+/-50 % moves theta by +/-0.56 K at 2.25 LPM."
+
+blade_air_temperature_C:
+  value: 35.0
+  status: ASSUMED
+  why: Only used to split the 350 W between the two paths of the resistance network.
+  sensitivity: "At 25-45 C the downward share stays between 0.7 % and 1.1 %."
+
+fin_layout_rule:
+  value: "n = floor((W - gap)/(t + gap)), array centred"
+  status: ASSUMED
+  why: Gives 11 fins for the final design, matching the 11 fins counted in report Fig 38(c).
+
+surrogate_rows:
+  value: "46 rows of sweep 3 (DP1-DP40, DP42-DP47)"
+  status: REPORT (appendix code: Excel range B4:E49)
+  why: The three verification runs DP0, DP41 and DP48 were added after the optimizer run.
+
+friction_segments_4Px2S:
+  value: "last two segments = 0.70 m header + 0.05 m QD stub (mirror of the inlet side)"
+  status: ASSUMED
+  why: The appendix listing is cut at a page break. This completion reproduces the report's 19.9 Pa exactly.
+
+digitised_curves:
+  value: "height sweep (Fig 9), mesh study element counts (Fig 3)"
+  status: DIGITISED
+  why: Temperatures at 22 mm and all mesh-study temperatures are printed in the report; the rest are read off the plot to about +/-0.02 K and +/-0.1 Pa.

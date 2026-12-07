@@ -1,0 +1,3 @@
+heat_sink_material,max_chip_temp_C,k_W_mK,density_kg_m3,cp_J_kgK
+copper,76.54,387.6,8978,381
+aluminium,96.11,202.4,2719,871

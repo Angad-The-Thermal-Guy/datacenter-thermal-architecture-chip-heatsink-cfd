@@ -1,0 +1,7 @@
+fin_length_mm,max_chip_temp_C,pressure_drop_Pa,source
+25,62.85,2.88,data labels on report Fig 12
+50,56.30,5.33,data labels on report Fig 12
+75,55.38,7.78,data labels on report Fig 12
+100,55.21,10.24,data labels on report Fig 12
+125,55.17,12.69,data labels on report Fig 12
+150,55.17,15.14,data labels on report Fig 12

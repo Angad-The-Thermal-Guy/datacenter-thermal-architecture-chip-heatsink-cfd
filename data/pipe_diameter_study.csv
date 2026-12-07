@@ -1,0 +1,4 @@
+pipe_diameter_mm,header_length_mm,flow_per_chip_LPM,max_chip_temp_C,pressure_drop_Pa,observation
+10,10,0.856,75.45,55.46,strong recirculation zone in inlet header
+15,15,0.856,75.91,42.74,recirculation zone almost gone
+20,20,0.856,76.54,5.005,no recirculation; even flow across fins (selected)
