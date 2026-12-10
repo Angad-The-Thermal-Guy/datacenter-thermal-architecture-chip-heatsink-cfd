@@ -1,12 +1,8 @@
 # Publishing checklist
 
-## 1. Replace the placeholder
+## 1. GitHub username
 
-Search the repository for `YOUR-GITHUB-USERNAME` and replace it with your GitHub username. It appears in:
-
-- `README.md` (interactive viewer link)
-- `site/index.html` (back-to-repository link)
-- `docs/linkedin_post.md`
+Done: links use `Angad-The-Thermal-Guy` (README viewer link, `site/index.html`, `docs/linkedin_post.md`, case-study PDF footer).
 
 ## 2. Create the repository (GitHub Desktop)
 
@@ -18,7 +14,7 @@ Search the repository for `YOUR-GITHUB-USERNAME` and replace it with your GitHub
 
 Repository **Settings > Pages > Build and deployment**: Source = "Deploy from a branch", Branch = `main`,
 folder = `/ (root)`. After a minute the viewer is live at
-`https://YOUR-GITHUB-USERNAME.github.io/datacenter-thermal-architecture-chip-heatsink-cfd/site/`
+`https://angad-the-thermal-guy.github.io/datacenter-thermal-architecture-chip-heatsink-cfd/site/`
 (the README already links there).
 
 ## 4. Make it visible

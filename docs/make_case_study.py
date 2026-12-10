@@ -103,7 +103,7 @@ def main() -> None:
                        "the layout. 21 unit tests.", B))
     s.append(Spacer(1, 4))
     s.append(Paragraph("Four-person team project, MIE1242, University of Toronto, fall 2025; this summary covers the chip- and blade-level "
-                       "design I led. Repository: github.com/YOUR-GITHUB-USERNAME/datacenter-thermal-architecture-chip-heatsink-cfd", SM))
+                       "design I led. Repository: github.com/Angad-The-Thermal-Guy/datacenter-thermal-architecture-chip-heatsink-cfd", SM))
     doc.build(s)
     print(out)
 

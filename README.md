@@ -16,7 +16,7 @@
 <img src="figures/renders/turntable.gif" width="46%" alt="Rotating view of the copper cold plate and its water domain">
 <img src="figures/renders/exploded.gif" width="46%" alt="Exploded view: die, TIM pad, copper cold plate, water domain">
 
-<sub>Geometry V1: copper skived-fin cold plate with isosceles top-centre manifold. Rebuilt in CadQuery from the design parameters. <a href="https://YOUR-GITHUB-USERNAME.github.io/datacenter-thermal-architecture-chip-heatsink-cfd/site/">Open the interactive 3D viewer</a>.</sub>
+<sub>Geometry V1: copper skived-fin cold plate with isosceles top-centre manifold. Rebuilt in CadQuery from the design parameters. <a href="https://angad-the-thermal-guy.github.io/datacenter-thermal-architecture-chip-heatsink-cfd/site/">Open the interactive 3D viewer</a>.</sub>
 
 </div>
 
